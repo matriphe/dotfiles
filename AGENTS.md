@@ -24,7 +24,7 @@ When an AI agent writes or commits changes in this repository, it MUST:
 - Identify the model used in the commit message body.
 - Include effort information when available.
 - Clearly identify that the changes were written with the help of and committed by AI.
-- Add the AI agent as a co-author using a `Co-authored-by:` trailer.
+- Add a `Co-authored-by:` trailer identifying the AI agent to every commit.
 
 Generic template:
 
@@ -43,8 +43,6 @@ AI: update configuration documentation
 Written with the help of and committed by AI using model gpt-5.6-luna (low).
 Co-authored-by: Codex <noreply@openai.com>
 ```
-
-The co-author name and email MUST match the AI agent that performed the work.
 
 ### Pull requests and merge requests
 
