@@ -32,6 +32,7 @@ Generic template:
 AI: <imperative change summary>
 
 Written with the help of and committed by AI using model <model-id> (<effort, if available>).
+
 Co-authored-by: <agent-name> <agent-email>
 ```
 
