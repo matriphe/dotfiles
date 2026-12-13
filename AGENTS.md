@@ -42,6 +42,7 @@ For example, a Codex commit may use:
 AI: update configuration documentation
 
 Written with the help of and committed by AI using model gpt-5.6-luna (low).
+
 Co-authored-by: Codex <noreply@openai.com>
 ```
 
